@@ -1,10 +1,11 @@
+The string that replaces the *Sub-Command* on match
+
 # Properties
 | Position | Presence |
 | :------: | :------: |
 |   `-1`   | Required |
 
 # Details
-- **Description**: The string that replaces the *Sub-Command* on match
 - **Relation with other positionals**
 	- **Argument Position**: followed by the *Sub-Command*; the last positional
 	- **Command-line**: Replaces *Sub-Command* 

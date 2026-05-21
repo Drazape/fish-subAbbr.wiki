@@ -1,10 +1,11 @@
+The *Sub-Command* token to be matched on the command-line
+
 # Properties
 | Position | Presence |
 | :------: | :------: |
 |   `-2`   | Required |
 
 # Details
-- **Description**: The *Sub-Command* token to be matched on the command-line
 - **Relation with other positionals**
 	- **Argument Position**: The *Sub-Command* come between the *Initial Arguments* and the *Expansion*
 	- **Command-line**: Replaced with the *Expansion*
