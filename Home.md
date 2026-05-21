@@ -33,3 +33,6 @@ This program is designed to
 - Remain customizable for complex abbreviations
 - Management of such abbreviations
 - Distribution of abbreviations (like completions) from multiple-sources, and the co-existence of each.
+- Improving upon `builtin abbr`
+	- If a *Sub-Command* was escaped once on the command-line, you don't have to do it again
+  - The flags modifying the argument treatement don't modify the argument structure. (don't accept values if it is already setup to be provided as a positional otherwise)
