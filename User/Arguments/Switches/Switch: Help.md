@@ -1,4 +1,4 @@
-Show a reference manual — consisting of the [purpose](Home#Purpose "The purpose of the command") & [arguments](../ "All supported commands")
+Show a reference manual — consisting of the [purpose](Home#Purpose "The purpose of the command") & [arguments](https://github.com/Drazape/fish-subAbbr#Arguments "All supported commands")
 
 # Properties
 | Value | Short |  Long  | Inherited |
