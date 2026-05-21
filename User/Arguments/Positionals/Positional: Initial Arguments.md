@@ -13,9 +13,9 @@ These are the arguments that must precede on the command-line for the *Sub-Comma
 - **Relation with other positionals**: The *Initial Arguments* given that precede the *Sub-Command* to be expanded become the *Initial Arguments* of the *Expansion* upon expansion
 - **Variable Arguments**: Each argument is given seperately. This is to ensure that the expansion occurs for equifinal token expansions.
 ## Customizable Behavior
-- [⚙️](#Switch:-Regard-Flags) **Ignored Flags**: Flags in the Initial Arguments on the command-line are ignored.
-- [⚙️](#Switch:-Degrade) **`run0` Acknowledgement**: Expansion will be considered even if the command is prefixed with `run0` for elevation.
-- [⚙️](#Switch:-Regular-Expressions) **Single Permutation**: Due to Fish's internal restrictions, you cannot have the same *Sub-Command* with different *Initial Argument* permutations (excluding the *Base Command* — the 1st argument) with plain text Sub-Command matching.
+- [⚙️](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args") **Ignored Flags**: Flags in the Initial Arguments on the command-line are ignored.
+- [⚙️](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration") **`run0` Acknowledgement**: Expansion will be considered even if the command is prefixed with `run0` for elevation.
+- [⚙️](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Match *Sub-Command* with RegExp") **Single Permutation**: Due to Fish's internal restrictions, you cannot have the same *Sub-Command* with different *Initial Argument* permutations (excluding the *Base Command* — the 1st argument) with plain text Sub-Command matching.
 
 # Usage
 ```fish
