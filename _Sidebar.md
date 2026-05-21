@@ -13,3 +13,4 @@
 - [Expansion](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string")
 ### Switch
 - [Help](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Help "Show a reference manual")
+- [Degrade](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration")
