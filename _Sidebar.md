@@ -5,7 +5,7 @@
 - [Methods](https://github.com/Drazape/fish-subAbbr/wiki/Distribution:-Methods "Ways of distributing packages")
 
 # Usage
-## [Installation](Installation "System & User, Common & disto-specific installation methods")
+## [Installation](Installation "System & User, Common & distro-specific installation methods")
 ## Arguments
 ### Positional
 - [Initial Arguments](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Initial-Arguments "Args preceding *Sub-Command*")

@@ -10,14 +10,14 @@ This is a 3rd-party solution to the problems:
 > These discussions in the official Fish repository were discovered after the first pre-release of the program. That means, it is primarily the product of the personal problem being faced by the developer.
 
 ## Internal Built-in
-Though the original `abbr` built-in is capable of creating all sorts of abbreviations, but if we use the built-in methods without any complex custom functions and parsing of `commandline`, it leads to abbreviations that are
+Though the original `abbr` built-in is capable of creating all sorts of abbreviations, if we use the built-in methods without any complex custom functions and parsing of `commandline`, it leads to abbreviations that are
 - Fired off even when the subcommand lies in unexpected positions
-- Not fired of when used with `run0`
+- Not fired off when used with `run0`
 - Hard customization
 
 ## Individual solutions
 The problem with this approach is that multiple repetitive functions are created, violating the [DRY principle](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
-This leads to maintainibility hell and difficulty & time-consumption in creating abbreviations. Any simple solutions lead to abbreviations that: 
+This leads to maintainability hell and difficulty & time-consumption in creating abbreviations. Any simple solutions lead to abbreviations that: 
 - [Fail on only Enter (not followed by space)](https://github.com/fish-shell/fish-shell/issues/11944#issuecomment-3478417297)
 - Not expanded when used with switches
 - Require explicit handling of `run0`
@@ -28,7 +28,7 @@ This leads to maintainibility hell and difficulty & time-consumption in creating
 
 ## Birth Aim
 This program is designed to
-- Tackle this issues
+- Tackle these issues
 - Accessible creation of such abbreviations
 - Remain customizable for complex abbreviations
 - Management of such abbreviations

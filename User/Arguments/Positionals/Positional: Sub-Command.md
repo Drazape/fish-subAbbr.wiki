@@ -7,7 +7,7 @@ The *Sub-Command* token to be matched on the command-line
 
 # Details
 - **Relation with other positionals**
-	- **Argument Position**: The *Sub-Command* come between the *Initial Arguments* and the *Expansion*
+	- **Argument Position**: The *Sub-Command* comes between the *Initial Arguments* and the *Expansion*
 	- **Command-line**: Replaced with the *Expansion*
 - **Single Token**: It must comprise of only one token; i.e., only one token can be replaced by the expansion. (Fish imposed; reasonable: UX)
 ## Customizable Behavior

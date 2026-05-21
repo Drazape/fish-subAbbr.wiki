@@ -14,5 +14,5 @@ Position the cursor at the delimiter present in the *Expansion*
 
 # Usage
 ```fish
-sub-abbr … <SET_CURSOR FLAG> (?:`--`) …
+sub-abbr … <SET-CURSOR FLAG> (?:`--`) …
 ```

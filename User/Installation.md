@@ -20,18 +20,18 @@ Move the directories into your Fish configuration in the home directory (`~/.con
 ## System
 ### Automatic
 #### Script (local)
-This locally installs the program and updates each time it is ran
+This locally installs the program and updates each time it is run
 ```fish
 curl -fsSL 'https://raw.githubusercontent.com/Drazape/fish-subAbbr/main/install.fish' | run0 fish -NP
 ```
 #### Package Manager
-As of now, there is no distribution package manager supported.
+As of now, no distribution package manager is supported.
 
 ##### NixOS
 A flake with convenient configuration options is planned.
 
 ###### Workaround
-For now, the installation can be worked-around (with automatic updates). This way is not supported and may stop working after an update.
+For now, the installation can be worked around (with automatic updates). This method is not supported and may stop working after an update.
 
 > [!WARNING]
 > You will need to manually install the dependency: [fish-helpText][fish-helpText]

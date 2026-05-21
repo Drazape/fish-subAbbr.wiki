@@ -8,7 +8,7 @@ Dynamically expand using a command's output as the *Expansion* string
 # Details
 - **Relation**
 	- The *Expansion* is determined by a command's output instead of a fixed string
-- **Single token**: Just like `builtin abbr`, the *Function* must only comprise of a single command.
+- **Single token**: Just like `builtin abbr`, the *Function* must only consist of a single command.
 - **Use-case**: Dynamically generating expansions.
 > [!TIP]
 > Pair it with *Regex* to generate *Expansions* based on a dynamic *Sub-Command* on the command-line
@@ -17,7 +17,7 @@ Dynamically expand using a command's output as the *Expansion* string
 
 # Usage
 ```fish
-sub-abbr … <REGEXP FLAG> (?:`--`) …
+sub-abbr … <FUNCTION FLAG> (?:`--`) …
 ```
 
 ## Function
@@ -25,4 +25,4 @@ sub-abbr … <REGEXP FLAG> (?:`--`) …
 - **Argument**: The argument is called with the matched *Sub-Command* as the only argument (in)
 
 > [!TIP]
-> In case of a having the Function as a command with custom arguments, the *Sub-Command* will be the last argument
+> In case of having the Function as a command with custom arguments, the *Sub-Command* will be the last argument

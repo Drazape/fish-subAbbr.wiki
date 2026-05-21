@@ -11,7 +11,7 @@ These are the arguments that must precede on the command-line for the *Sub-Comma
 
 # Details
 - **Relation with other positionals**: The *Initial Arguments* given that precede the *Sub-Command* to be expanded become the *Initial Arguments* of the *Expansion* upon expansion
-- **Variable Arguments**: Each argument is given seperately. This is to ensure that the expansion occurs for equifinal token expansions.
+- **Variable Arguments**: Each argument is given separately. This is to ensure that the expansion occurs for equifinal token expansions.
 ## Customizable Behavior
 - [⚙️](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args") **Ignored Flags**: Flags in the Initial Arguments on the command-line are ignored.
 - [⚙️](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration") **`run0` Acknowledgement**: Expansion will be considered even if the command is prefixed with `run0` for elevation.
@@ -33,4 +33,4 @@ sub-abbr <INITIAL_ARGUMENTS> <Sub-Command> <Expansion>
 Each argument is separately matched by parsing the command-line so that:
 - The arguments don't include the *Base Command*
 - `run0` is stripped out (unless [degraded](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration"))
-- Any flags are stripped out (unless [regarded](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flag "Acknowledge flags in Initial Args"))
+- Any flags are stripped out (unless [regarded](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args"))

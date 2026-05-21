@@ -1,9 +1,9 @@
 Acknowledge flags part of the *Initial Arguments*
 
 # Properties
-| Value | Short |    Long   | Inherited |
-| :---: | :---: | :-------: | :-------: |
-|  None |  `0`  | `degrade` |     ❌    |
+| Value | Short |      Long      | Inherited |
+| :---: | :---: | :------------: | :-------: |
+|  None |  `s`  | `regard-flags` |     ❌    |
 
 # Details
 - **Relation**: *Initial Arguments* (command-line): flags — if found as one of the *Initial Arguments* — aren't ignored, and must match for the expansion to occur
