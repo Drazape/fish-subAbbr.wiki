@@ -18,6 +18,12 @@
 Each package is a single function in the repository that provides abbreviations for the specific command it corresponds to.
 > [!TIP]
 > Have a look at other packages defined in the repository before pushing your own here.
+
+> [!WARNING]
+> Legacy software with modern alternatives won't be included in the official repository.  
+> Tradition, familiarity with the legacy, inertia towards innovation—these won't be reasons accepted for "contributions."  
+> The ancients can build their own museum (legacy-stone repository).
+
 ## 3rd-party
 3rd-party packages/repositories can use the program however they want. For example:
 - Simple packages can directly distribute the abbreviations into shell initialization configuration. This way they don't need to be enabled after they have been installed (it was installed for the purpose of using it after all)
