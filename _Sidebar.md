@@ -1,8 +1,14 @@
-# [Home](Home)
+# [Home](Home "General Information")
 
 # Distribution
 - [General Guidance](https://github.com/Drazape/fish-subAbbr/wiki/Distribution:-General-Guidance "General Guidance on creating packages for distribution")
 - [Methods](https://github.com/Drazape/fish-subAbbr/wiki/Distribution:-Methods "Ways of distributing packages")
 
-# User
-- [Installation](Installation)
+# Usage
+## [Installation](Installation "System & User, Common & disto-specific installation methods")
+## Arguments
+### Positional
+- [Initial Arguments](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Initial-Arguments "Args preceding *Sub-Command*")
+- [Sub-Command](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Sub-Command "Token to match & replace")
+- [Expansion](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string")
+### Switch
