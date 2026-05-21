@@ -1,5 +1,4 @@
 # Dependencies
-- [systemd](https://systemd.io/ "Escape strings for usage in systemd unit names") (`systemd-escape`)
 - [fish-helpText][fish-helpText] (`help-text`)
 
 # Procedure
