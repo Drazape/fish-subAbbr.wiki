@@ -12,7 +12,12 @@
 - [Sub-Command](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Sub-Command "Token to match & replace")
 - [Expansion](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string")
 ### Switch
+#### Info
 - [Help](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Help "Show a reference manual")
+- [List](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-List "Get identities")
+#### Manage
+- [Erase](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Erase "Erase abbrs with identity")
+##### Create
 - [Degrade](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration")
 - [Regard Flags](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args")
 - [Set Cursor](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Set-Cursor "Position the cursor at `%`")
