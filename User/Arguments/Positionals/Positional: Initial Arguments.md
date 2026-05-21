@@ -28,3 +28,9 @@ sub-abbr <INITIAL_ARGUMENTS> <Sub-Command> <Expansion>
 
 - `sub-abbr `**`jj`**` ci commit`
 - `sub-abbr -0c `**`run0 nh os`**` switch 'switch % --bypass-root-check'`
+
+# Implementation Details
+Each argument is separately matched by parsing the command-line so that:
+- The arguments don't include the *Base Command*
+- `run0` is stripped out (unless [degraded](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration"))
+- Any flags are stripped out (unless [regarded](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flag "Acknowledge flags in Initial Args"))
