@@ -12,3 +12,4 @@
 - [Sub-Command](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Sub-Command "Token to match & replace")
 - [Expansion](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string")
 ### Switch
+- [Help](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Help "Show a reference manual")
