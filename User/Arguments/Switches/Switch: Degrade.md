@@ -1,9 +1,9 @@
 Disable `run0` command-prefix toleration
 
 # Properties
-| Value | Short |    Long   |
-| :---: | :---: | :-------: |
-|  None |  `0`  | `degrade` |
+| Value | Short |    Long   | Inherited |
+| :---: | :---: | :-------: | :-------: |
+|  None |  `0`  | `degrade` |     ❌    |
 
 # Details
 - **Relation**: *Initial Arguments*: prepended `run0` would no longer be specially accepted

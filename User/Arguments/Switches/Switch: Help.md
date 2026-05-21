@@ -1,9 +1,9 @@
 Show a reference manual — consisting of the [purpose](Home#Purpose "The purpose of the command") & [arguments](../ "All supported commands")
 
 # Properties
-| Value | Short |  Long  |
-| :---: | :---: | :----: |
-|  None |  `h`  | `help` |
+| Value | Short |  Long  | Inherited |
+| :---: | :---: | :----: | :-------: |
+|  None |  `h`  | `help` |     ❌    |
 
 # Details
 - **Relation with other arguments**: All the other arguments are ignored with this switch
