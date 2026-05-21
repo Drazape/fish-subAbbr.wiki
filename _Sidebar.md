@@ -14,3 +14,4 @@
 ### Switch
 - [Help](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Help "Show a reference manual")
 - [Degrade](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration")
+- [Regard Flags](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args")
