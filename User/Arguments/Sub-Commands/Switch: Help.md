@@ -1,4 +1,4 @@
-Show a reference manual — consisting of the [purpose](Home#Purpose "The purpose of the command") & [arguments](https://github.com/Drazape/fish-subAbbr#Arguments "All supported commands")
+Show a reference manual for the given sub-command
 
 # Properties
 | Value | Short |  Long  | Inherited |
@@ -6,13 +6,14 @@ Show a reference manual — consisting of the [purpose](Home#Purpose "The purpos
 |  None |  `h`  | `help` |     ❌    |
 
 # Details
-- **Relation with other arguments**: All the other arguments are ignored with this switch
+- **Universal**: This switch is supported by all the sub-commands (and without any)
+- **Relation with other arguments**: All the other switches are ignored with this one
 - **Implementation**: It uses [*fish-helpText*](https://github.com/Drazape/fish-helpText "Fish library to generate formatted ANSI reference texts") for transpiling the input into ANSI
 - **Use**: Doesn't do any operation. Only for recalling command usage
 
 # Usage
 ```fish
-sub-abbr … <HELP FLAG> (?:`--`) …
+sub-abbr (?:<sub-command>) <HELP FLAG> (?:`--`) …
 ```
 
 > [!NOTE]
