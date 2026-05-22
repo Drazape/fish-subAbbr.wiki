@@ -8,10 +8,10 @@
 
 > [!NOTE]
 > Each official repository-compatible package is simply a function. The functions outside the official repository must have a unique suffix to avoid conflicts, while the official repository packages are prohibited from having one.
-> 	- **Official**: `_sub-abbr_<command>`
+> 	- **Official**: `_sub-abbr_pkg_<command>`
 > 	- **3rd-party**:
-> 		- **Single-Command**: `_sub-abbr_<command>_<pkgname/purpose>`
-> 		- **Multi-Command**: `_sub-abbr_<pkgname/purpose>`
+> 		- **Single-Command**: `_sub-abbr_pkg_<command>_<pkgname/purpose>`
+> 		- **Multi-Command**: `_sub-abbr_pkg_<pkgname/purpose>`
 
 # Methods
 ## Official Repository

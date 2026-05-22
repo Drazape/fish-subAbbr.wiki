@@ -2,7 +2,7 @@
 To be compatible with the official repository helper, each package (a function) must do a job depending on the distribution of the package to be able to be enabled with `sub-abbrs` — the package repository helper/pkg-enabler. It is safer to meet both the requirements.
 
 - **Static**: The function runs on the [events](https://fishshell.com/docs/4.6/language.html#event-handlers "automatically run when a specific event takes place"): `sub-abbr{s,_<commands>}`
-- **Dynamic**: The function name must have the format `_sub-abbr_<id>`, where `id` is what is given as an argument to `sub-abbrs`
+- **Dynamic**: The function name must have the format `_sub-abbr_pkg_<id>`, where `id` is what is given as an argument to `sub-abbrs`
 
 > [!NOTE]
 > ## Function Types
