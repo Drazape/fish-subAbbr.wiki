@@ -16,8 +16,8 @@ Erase a content-aware abbreviation by its identity
 > In case of Fixed Strings, it is always more intuitive to use the built-in `abbr --erase <Sub-Command>` (interactively)
 
 # Arguments
-1. [**Initial Arguments**](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Initial-Arguments "Wiki Page"): The *Initial Arguments* given to the abbreviation during creation
-2. [**Sub-Command**](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Sub-Command "Wiki Page"): The *Sub-Command* given to the abbreviation during creation
+1. [**Initial Arguments**](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Initial-Arguments "Wiki Page"): The *Initial Arguments* passed during creation
+2. [**Sub-Command**](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Sub-Command "Wiki Page"): The *Sub-Command* passed during creation
 
 # Usage
 ```fish
