@@ -11,7 +11,7 @@ List the identity of each content-aware abbreviation loaded
 	- Intuitively erasing content-aware abbreviations (in case of [RegExp][RegExp])
 	- Checking if a specific abbreviation already exists
 - **Implementation**: The output from `abbr` is parsed to get the identity encoded into the function name, which is further parsed to generate a human-intuitive identity
-- **Single ID**: Unlike `abbr` which can have the same identity repeated, this program uses a content-hashed identity
+- **Single ID**: Unlike `abbr` which can have the same identity repeated (and would require the `--command` flag), this program uses a content-addressable identity
 
 # Usage
 ```fish
