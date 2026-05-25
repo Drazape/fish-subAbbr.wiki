@@ -8,7 +8,7 @@ List the identity of each content-aware abbreviation loaded
 # Details
 - **No local args**: This sub-command doesn't accept any local arguments
 - **Uses**
-	- Intuitively erasing content-aware abbreviations (in case of [RegExp][RegExp])
+	- Intuitively erasing content-aware abbreviations (in case of sub-command [RegExp][RegExp])
 	- Checking if a specific abbreviation already exists
 - **Implementation**: The output from `abbr` is parsed to get the identity encoded into the function name, which is further parsed to generate a human-intuitive identity
 - **Single ID**: Unlike `abbr` which can have the same identity repeated (and would require the `--command` flag), this program uses a content-addressable identity

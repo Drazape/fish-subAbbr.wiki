@@ -15,7 +15,7 @@ Create context-aware sub-command abbreviations
 | :--: | ----------- | :--: | :---: | :-----------------------------: |
 | [**Degrade**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Wiki Page") | Disable toleration of `run0` as the command prefix; i.e., do not expand the *Sub-Command* if the *Initial Args* is prefixed with `run0` | `degrade` | `0` | ❌ |
 | [**Regard Flags**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Wiki Page") | Acknowledge flags in the *Initial Arguments*; If not set, switches in the *Initial Arguments* are ignored | `regard-flags` | `s` | ❌ |
-| [**RegExp**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Wiki Page") | Match *Sub-Command* with Regular Expressions. Essential for abbreviating the same pair of *Sub-Command* & *Initial Arguments* | `regex` | `r` | ✅ |
+| [**RegExp**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Wiki Page") | Match command-line arguments with Regular Expressions. Essential (with `subcommand`) for abbreviating the same pair of *Sub-Command* & *Initial Arguments* | `regex` | `r` | ✅ |
 | [**Set Cursor**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Set-Cursor "Wiki Page") | Set the cursor to a position. Same usage as the internal switch | `set-cursor` | `c` | ✅ | 
 | [**Function**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Function "Wiki Page") | Use the output of a command as the *Expansion* | `function` | `f` | ✅ |
 

@@ -11,7 +11,7 @@ Dynamically expand using a command's output as the [*Expansion*][Expansion]) str
 - **Single token**: Just like `builtin abbr`, the *Function* must only consist of a single command.
 - **Use-case**: Dynamically generating expansions.
 > [!TIP]
-> Pair it with [*RegExp*](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Match *Sub-Command* with RegExp") to generate [*Expansion*](Expansion)s based on a dynamic [*Sub-Command*][Sub-Command] on the command-line
+> Pair it with [*RegExp*](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Match command-line arguments with RegExp") to generate [*Expansion*](Expansion)s based on a dynamic [*Sub-Command*][Sub-Command] on the command-line
 
 - **Implementation**: Not passed to `builtin abbr`. The command is executed manually, but the same arguments are passed.
 

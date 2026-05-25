@@ -19,7 +19,7 @@ Local Switches:
 - [Degrade](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Degrade "Disable `run0` toleration")
 - [Regard Flags](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Acknowledge flags in Initial Args")
 - [Set Cursor](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Set-Cursor "Position the cursor at `%`")
-- [Regular Expression](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Match *Sub-Command* with RegExp")
+- [Regular Expression](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Match command-line arguments with RegExp")
 - [Function](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Function "Use a command's output as the *Expansion*")
 #### [Identity](https://github.com/Drazape/fish-subAbbr/wiki/Sub-Command:-Erase "Manage abbrs by their identities")
 - [List](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-List "Get identities")
