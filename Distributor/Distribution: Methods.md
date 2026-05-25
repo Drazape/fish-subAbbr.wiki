@@ -24,6 +24,9 @@ Each package is a single function in the repository that provides abbreviations 
 > Tradition, familiarity with the legacy, inertia towards innovation—these won't be reasons accepted for "contributions."  
 > The ancients can build their own museum (legacy-stone repository).
 
+> [!TIP]
+> Use the [function library](https://github.com/Drazape/fish-subAbbr/tree/main/functions/sub-abbr/lib/) to create packages more easily using abstractions
+
 ## 3rd-party
 3rd-party packages/repositories can use the program however they want. For example:
 - Simple packages can directly distribute the abbreviations into shell initialization configuration. This way they don't need to be enabled after they have been installed (it was installed for the purpose of using it after all)

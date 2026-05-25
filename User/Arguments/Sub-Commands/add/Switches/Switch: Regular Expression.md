@@ -19,7 +19,7 @@ Match command-line arguments with *Regular Expression*s
 - **Single Token**: The *Regular Expression* is only matched against the individual arguments (not the entire command-line)
 - **Use-case**: Matching command-line arguments dynamically
 > [!TIP]
-> Pair it with [*Function*](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Function "Use a command's output as the *Expansion*") to generate [*Expansions*](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string") based on the current command-line
+> Pair it with [*Expander*](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Expander "Use a command's output as the *Expansion*") to generate [*Expansions*](https://github.com/Drazape/fish-subAbbr/wiki/Positional:-Expansion "replacement string") based on the current command-line
 
 - **Implementation**
 	- **Sub-Command**: It is directly passed to `builtin abbr` with the [*Sub-Command*][Sub-Command] as the value

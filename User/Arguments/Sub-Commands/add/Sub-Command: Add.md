@@ -17,7 +17,7 @@ Create context-aware sub-command abbreviations
 | [**Regard Flags**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regard-Flags "Wiki Page") | Acknowledge flags in the *Initial Arguments*; If not set, switches in the *Initial Arguments* are ignored | `regard-flags` | `s` | ❌ |
 | [**RegExp**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Regular-Expression "Wiki Page") | Match command-line arguments with Regular Expressions. Essential (with `subcommand`) for abbreviating the same pair of *Sub-Command* & *Initial Arguments* | `regex` | `r` | ✅ |
 | [**Set Cursor**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Set-Cursor "Wiki Page") | Set the cursor to a position. Same usage as the internal switch | `set-cursor` | `c` | ✅ | 
-| [**Function**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Function "Wiki Page") | Use the output of a command as the *Expansion* | `function` | `f` | ✅ |
+| [**Expander**](https://github.com/Drazape/fish-subAbbr/wiki/Switch:-Expander "Wiki Page") | Use the output of a command as the *Expansion* | `expander` | `e` | ✅ |
 
 # Usage
 ```fish
