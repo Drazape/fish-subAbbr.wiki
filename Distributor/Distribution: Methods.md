@@ -15,7 +15,7 @@
 
 # Methods
 ## Official Repository
-Each package is a single function in the repository that provides abbreviations for the specific command it corresponds to.
+Each package is a single function in the repository that provides abbreviations (regular and context-aware) for the specific command it corresponds to.
 > [!TIP]
 > Have a look at other packages defined in the repository before pushing your own here.
 

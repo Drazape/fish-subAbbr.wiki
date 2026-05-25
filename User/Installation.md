@@ -2,11 +2,15 @@
 - [fish-helpText][fish-helpText] (`help-text`)
 
 # Procedure
-The installation involves simply moving the directories
+The installation involves moving Fish files from the directories
 - [`functions`](https://github.com/Drazape/fish-subAbbr/tree/main/functions) (→ `$fish_function_path`)
 - [`conf.d`](https://github.com/Drazape/fish-subAbbr/tree/main/conf.d)
 
-to the appropriate paths in the host system, depending on the installation type
+to the appropriate paths in the host system, depending on the installation type.
+
+Each file in `functions/` must be renamed such that each sub-directory's name is prefixed to it such that the file name is `parentDir_childDir_file`
+> [!TIP]
+> See the function's name in the respective file to obtain the file-name of it (`.fish` suffixed)
 
 # Scope
 ## User
@@ -63,13 +67,9 @@ For now, the installation can be worked around (with automatic updates). This me
 			builtins.concatStringsSep "\n" (
 				builtins.map builtins.readFile 
 					(builtins.concatMap
-						(componentType:
-							let subDir = (inputs.fish-subAbbr + ("/"+componentType));
-							in (builtins.map
-								(baseName: (subDir + ("/"+baseName)))
-								(builtins.filter
+						(componentType: (builtins.filter
 									(baseName: ((builtins.match ".*\.fish$" baseName) == []))
-									(builtins.attrNames (builtins.readDir subDir)))))
+									(lib.filesystem.listFilesRecursive (inputs.fish-subAbbr + ("/"+componentType)))))
 						[ "functions" "completions" ]))
 		) + ''
 			…
