@@ -1,5 +1,5 @@
 # Dependencies
-- [fish-helpText][fish-helpText] (`help-text`)
+- [fish-helpText](https://github.com/Drazape/fish-helpText "Generate formatted console help reference texts") (`help-text`)
 
 # Procedure
 The installation involves moving Fish files from the directories
@@ -37,7 +37,7 @@ A flake with convenient configuration options is planned.
 For now, the installation can be worked around (with automatic updates). This method is not supported and may stop working after an update.
 
 > [!WARNING]
-> You will need to manually install the dependency: [fish-helpText][fish-helpText]
+> You will need to manually install the dependency: [fish-helpText](https://github.com/Drazape/fish-helpText "Generate formatted console help reference texts")
 
 - `flake.nix`:
 ```nix
@@ -82,5 +82,3 @@ For now, the installation can be worked around (with automatic updates). This me
 The files must be moved to the vendor (`vendor_*.d`) system-wide path
 - **Package Manager**: Normal system path managed by the package manager
 - **Local**: Local directory for non-packaged programs
-
-[fish-helpText]: https://github.com/Drazape/fish-helpText "Generate formatted console help reference texts"

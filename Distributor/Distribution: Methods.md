@@ -36,6 +36,3 @@ You might be able to get some creative inspiration by exploring existing package
 
 > [!TIP]
 > Make your 3rd-party project discoverable with the [topic](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics#adding-topics-to-your-repository): [`fish-subabbr`](https://github.com/topics/fish-subabbr)
-
-
-
